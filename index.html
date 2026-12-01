@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CryptoPulse — Live Crypto Market Prices &amp; Breaking Blockchain News</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span id="current-date">Loading...</span>
+        <span class="dot">•</span>
+        <span class="live-badge"><span class="pulse"></span> Live Market (60s)</span>
+      </div>
+      <div class="topbar-right">
+        <select id="currency-select" class="btn-util" aria-label="Currency">
+          <option value="usd">USD ($)</option>
+          <option value="eur">EUR (€)</option>
+          <option value="idr">IDR (Rp)</option>
+        </select>
+        <button id="refresh-btn" class="btn-util">↻ Refresh</button>
+        <button id="theme-toggle" class="btn-util">☀️ Light</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon">₿</span>
+        <div>
+          <span class="brand-name">CRYPTO<span>PULSE</span></span>
+          <p class="brand-tag">Real-Time Crypto Prices, Market Cap &amp; Daily Global News</p>
+        </div>
+      </a>
+      <div class="search-wrap">
+        <input type="search" id="search-input" placeholder="Search coin or news..." aria-label="Search" />
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-wrap">
+    <!-- Top Ad Slot Placeholder (Siap dipasang Adsterra 728x90) -->
+    <!-- Tempel kode Banner 728x90 Adsterra Anda di sini nanti -->
+
+    <!-- Live Market Table -->
+    <section class="market-section">
+      <div class="section-head">
+        <h2>📈 Live Cryptocurrency Market</h2>
+        <span id="market-status" class="meta-text">Loading prices...</span>
+      </div>
+      <div class="table-wrap">
+        <table class="market-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Coin</th>
+              <th>Price</th>
+              <th>24h %</th>
+              <th>24h Volume</th>
+              <th>Market Cap</th>
+            </tr>
+          </thead>
+          <tbody id="market-tbody">
+            <tr><td colspan="6" class="loading-cell">Fetching live market data...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Middle Ad Slot Placeholder (Siap dipasang Adsterra Native Banner) -->
+    <!-- Tempel kode Native Banner Adsterra Anda di sini nanti -->
+
+    <!-- Crypto News Grid -->
+    <section class="news-section">
+      <div class="section-head">
+        <h2>📰 Latest Global Crypto News</h2>
+        <span id="news-count" class="meta-text">0 articles</span>
+      </div>
+      <div id="news-grid" class="news-grid">
+        <div class="loading-box">Loading latest crypto news...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year-now">2026</span> <strong>CryptoPulse</strong> — Live Crypto Prices &amp; Blockchain News.</p>
+      <p class="meta-text">Market data powered by CoinGecko • News auto-updated daily.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

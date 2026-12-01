@@ -1,0 +1,8 @@
+{
+  "name": "cryptopulse-live",
+  "version": "1.0.0",
+  "description": "International Live Crypto Market Tracker & Daily Crypto News",
+  "scripts": {
+    "update-news": "node scripts/fetch-crypto-news.js"
+  }
+}
